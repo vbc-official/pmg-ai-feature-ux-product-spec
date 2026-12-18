@@ -1,0 +1,17 @@
+{
+  "name": "pmg-ai-feature-ux-product-spec",
+  "displayName": "Specifying Probabilistic AI Features, Latency Budgets, and Fallbacks (Đặc tả sản phẩm cho tính năng AI xác suất, ngân sách độ trễ và phương án dự phòng)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pmg-ai-feature-ux-product-spec",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Specifying Probabilistic AI Features, Latency Budgets, and Fallbacks | Đặc tả sản phẩm cho tính năng AI xác suất, ngân sách độ trễ và phương án dự phòng - Viết đặc tả sản phẩm chuyên",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pmg-ai-feature-ux-product-spec (Đặc tả sản phẩm cho tính năng AI xác suất, ngân sách độ trễ và phương án dự phòng) to my current task",
+    "Validate inputs and checklist for pmg-ai-feature-ux-product-spec"
+  ]
+}
